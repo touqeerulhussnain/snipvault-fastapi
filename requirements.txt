@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+asyncpg
+python-jose
+passlib
+python-dotenv
+httpx
+pytest
+alembic

@@ -1,0 +1,4 @@
+ADMIN = "admin"
+USER = "user"
+
+
